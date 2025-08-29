@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: SBMS-AdminServer
+server:
+  port: 9090
